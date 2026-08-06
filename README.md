@@ -22,3 +22,8 @@ PrepAI is an AI-powered web application that helps students and professionals pr
 ## Goal
 
 This project is being developed as part of the FlyRank Frontend AI Engineering Internship and will be expanded throughout the program.
+## Project Objectives
+
+- Help users prepare for interviews.
+- Improve technical and soft skills.
+- Provide AI-powered interview practice.
